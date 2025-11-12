@@ -1,0 +1,13 @@
+{
+	"name": "n2sky",
+  	"version": "1.0.0",
+  	"workspaces": ["apps/*"],
+  	"dependencies": {},
+  	"devDependencies": {
+    "turbo": "latest"
+  	},
+	"scripts": {
+  		"dev": "turbo run dev --filter=web"
+	},
+	"packageManager": "pnpm@9.0.0"
+}
